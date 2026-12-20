@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">잠들면 끄기</string>
+    <string name="accessibility_description">유튜브에서 터치·스크롤 같은 조작이 있었는지 확인하고, 설정한 시간 동안 조작이 없으면 화면을 잠그는 데에만 사용합니다. 화면의 내용은 읽지 않습니다.</string>
+    <string name="title">잠들면 끄기</string>
+    <string name="desc">유튜브(영상·쇼츠)에서 설정한 시간 동안 조작이 없으면 재생을 일시정지하고 화면을 잠급니다. 자기 전에 취침 모드를 켜세요.</string>
+    <string name="open_accessibility">① 접근성 설정 열기</string>
+    <string name="open_notification">② 알림 접근 설정 열기</string>
+    <string name="sleep_mode">취침 모드</string>
+    <string name="sleep_mode_hint">한 번 실행되면 자동으로 꺼집니다. 유튜브를 벗어나거나 화면이 꺼지면 타이머가 멈춥니다.</string>
+    <string name="timeout_title">조작이 없을 때 끄는 시간</string>
+    <string name="start_test">30초 후 종료 테스트 시작</string>
+    <string name="cancel_test">테스트 취소</string>
+    <string name="perm_needed">권한이 필요합니다. 위 ①, ② 버튼으로 이 앱을 켜 주세요.</string>
+    <string name="warn_title">곧 화면을 끕니다</string>
+    <string name="warn_text">1분 뒤 유튜브를 멈추고 화면을 잠급니다.</string>
+    <string name="warn_extend">15분 더 보기</string>
+    <string name="channel_name">종료 예고 알림</string>
+</resources>
